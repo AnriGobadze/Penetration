@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hidden Login — Static Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="banner">TEST ENVIRONMENT — CLIENT-SIDE DEMO (SAFE TO HOST)</div>
+  <main class="center">
+    <h2>Hidden Login (unlinked)</h2>
+
+    <form id="loginForm" autocomplete="off">
+      <label>Username
+        <input name="username" id="username" required />
+      </label>
+      <label>Password
+        <input type="password" name="password" id="password" required />
+      </label>
+      <button type="submit">Login</button>
+    </form>
+
+    <p class="hint">Hint: try <code>admin</code> / <code>password123</code> — this is client-side only.</p>
+
+    <p><small>This site stores a simulated session in localStorage. Do not enter real passwords here.</small></p>
+  </main>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>
